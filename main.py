@@ -10,8 +10,9 @@ def emit_note() -> None:
     folder = os.environ.get("MAKEFUN_OUTPUT_DIR") or "/output"
     os.makedirs(folder, exist_ok=True)
     destination = os.path.join(folder, "entry.txt")
+    body = (LOVE_NOTE + "\n").rstrip("\n")
     with open(destination, "w", encoding="utf-8") as stream:
-        stream.write(LOVE_NOTE)
+        stream.write(body)
 
 
 if __name__ == "__main__":
