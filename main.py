@@ -1,6 +1,6 @@
 import os
 
-NOTE = "Left the hot water on for you. Romance isn't dead, it's just tepid."
+NOTE = "You look great today. The bags under your eyes said so too."
 
 
 def main():
